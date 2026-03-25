@@ -1,4 +1,4 @@
-'''def clean_heartrate_data(data: list) -> tuple:
+def clean_heartrate_data(data: list) -> tuple:
     clean_data = []
     removed_values = []
 
@@ -8,16 +8,16 @@
             clean_data.append(int(item))
         else:
             removed_values.append(item)
-    return (clean_data, removed_values)'''
+    return (clean_data, removed_values)
 
-def clean_heartrate_data(data: list) -> tuple:
+'''def clean_heartrate_data(data: list) -> tuple:
     for e in data:
         # to check if my daya is malforned (empty strings or 'NO DATA')
         if e != '':
         # type case val into an int
             new_val = int(e.strip())
             print(new_val)
-    return e
+    return e'''
 
 # This funciton takes one argument: data, with the data type of list being specified, and the output being a tuple.
 # The clean_data and removed_values lists are made pre-emptively.
