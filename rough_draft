@@ -1,0 +1,42 @@
+
+'''for item in data:
+        item = int(item)
+        if item.islist() == True:
+            clean_data.append(item)
+        else:
+            missing_values.append(item)
+
+
+def average(data: list) -> float:
+    total = 0.0
+    data = float(input())
+    list = clean_data
+    for data in list:
+        if 
+        return total / number
+    return average
+print(average)
+
+
+def median(data: list) -> float:
+    total = 0.0
+    median = (int(total) + 1) / 2
+    for data in list:
+
+    """
+    pass
+
+
+def range(data: list) -> float:
+
+    """
+    """
+
+    pass
+    
+        if item != 'NO DATA':
+            clean_data.append(item)
+        elif item != ' ':
+            clean_data.append(item)
+        else:
+            removed_values.append(item)
